@@ -1,19 +1,87 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>我的网站</title>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的个人主页</title>
+
     <style>
-      body {
-        font-family: Arial;
-        background: #f0f0f0;
-        text-align: center;
-        padding-top: 100px;
-      }
+        body {
+            margin: 0;
+            font-family: "Arial", sans-serif;
+            background: linear-gradient(135deg, #3a7bd5, #3a6073);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(12px);
+            text-align: center;
+            width: 90%;
+            max-width: 380px;
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 3px solid rgba(255, 255, 255, 0.8);
+            object-fit: cover;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 26px;
+        }
+
+        p {
+            font-size: 15px;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px 0;
+            margin: 8px 0;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #fff;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(4px);
+            transition: 0.25s;
+        }
+
+        .btn:hover {
+            background: rgba(255, 255, 255, 0.35);
+        }
     </style>
-  </head>
-  <body>
-    <h1>欢迎来到我的网站！</h1>
-    <p>这是免费托管的网页。</p>
-  </body>
+</head>
+
+<body>
+    <div class="card">
+        <img src="https://avatars.githubusercontent.com/u/0?v=4" class="avatar" alt="头像">
+
+        <h1>你的名字</h1>
+        <p>一句话介绍自己，比如：热爱技术的生活玩家🤖</p>
+
+        <a href="https://github.com/" class="btn">GitHub</a>
+        <a href="#" class="btn">我的博客</a>
+        <a href="#" class="btn">联系我</a>
+    </div>
+</body>
 </html>
